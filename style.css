@@ -233,7 +233,7 @@ button:hover {
 }
 
 #win-banner {
-
+  margin: 0;
 }
 
 #win-banner h1 {
@@ -294,7 +294,7 @@ button:hover {
 }
 
 #lose-banner {
-
+margin: 0;
 }
 
 .lose-banner h1 {
